@@ -1,0 +1,7 @@
+starlette
+python-multipart
+uvicorn
+numpy
+pandas
+scikit-learn
+opencv-python-headless
